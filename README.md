@@ -1,5 +1,5 @@
 # Hi, I'm Tamvirul 👋
-Learning AI chatbot development. Aspiring AI Engineer.
+Learning AI chatbot development, AI Automation. Aspiring AI Engineer.
 
 ## Featured Project
 
