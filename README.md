@@ -1,16 +1,13 @@
-## Hi there 👋
+# Hi, I'm Tamvirul 👋
+Learning AI chatbot development. Aspiring AI Engineer.
 
-<!--
-**tamvir-create/tamvir-create** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## Featured Project
 
-Here are some ideas to get you started:
+### Style Matrix System
+AI chatbot for garments production planning. Type a style name and get buyer, order and balance quantity, hourly output, targets and delivery date in one card. Includes a local AI summary (Ollama), admin panel, Excel import/export and voice search.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Tech:** Python, FastAPI, Ollama, TinyDB, Tailwind CSS
+
+[Demo Video](https://youtu.be/djHoSbkaJ9c) | [Source Code](https://github.com/tamvir-create/style-matrix-system)
+
+[![Style card](https://raw.githubusercontent.com/tamvir-create/style-matrix-system/main/doc/screenshoots/01-chat-style-card.png)](https://github.com/tamvir-create/style-matrix-system)
