@@ -1,5 +1,4 @@
-# Hi, I'm Tamvirul 👋
-Learning AI chatbot development, AI Automation. Aspiring AI Engineer.
+![Tamvirul Islam | 7 Years in RMG. Now Building AI.](github-banner.png)
 
 ## Featured Project
 
@@ -8,6 +7,4 @@ AI chatbot for garments production planning. Type a style name and get buyer, or
 
 **Tech:** Python, FastAPI, Ollama, TinyDB, Tailwind CSS
 
-[Demo Video](https://youtu.be/djHoSbkaJ9c) | [Source Code](https://github.com/tamvir-create/style-matrix-system)
-
-[![Style card](https://raw.githubusercontent.com/tamvir-create/style-matrix-system/main/doc/screenshoots/01-chat-style-card.png)](https://github.com/tamvir-create/style-matrix-system)
+[Demo Video](https://youtu.be/djHoSbkaJ9c) | [Source Code](https://github.com/tamvir-create/style-matrix-system) | [Portfolio](https://tamvir-create.github.io) | [LinkedIn](https://www.linkedin.com/in/tamvirul-islam-nahid/)
