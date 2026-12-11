@@ -1,4 +1,4 @@
-![Tamvirul Islam | 7 Years in RMG. Now Building AI.](github-banner.png)
+![Tamvirul Islam | 7 Years in RMG. Now learning AI Automation wokflow,AI intigration & AI agent develiopment.](github-banner.png)
 
 ## Featured Project
 
